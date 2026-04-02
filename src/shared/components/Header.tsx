@@ -1,12 +1,17 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { Menu, X, Globe } from "lucide-react";
 import { useTranslation } from "react-i18next";
 
 export const Header = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [mounted, setMounted] = useState(false);
   const { t, i18n } = useTranslation();
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
 
   const navLinks = [
     { name: t("header.home"), href: "#home", active: true },
@@ -50,7 +55,7 @@ export const Header = () => {
             className="flex items-center gap-2 text-on-surface-variant hover:text-white transition-colors"
           >
             <Globe className="w-5 h-5" />
-            <span className="font-bold uppercase text-sm">{i18n.language}</span>
+            <span className="font-bold uppercase text-sm">{mounted ? i18n.language : "..."}</span>
           </button>
           <a
             className="bg-primary text-on-primary px-6 py-2.5 rounded-sm font-bold scale-95 hover:scale-100 duration-200 ease-in-out"
@@ -66,7 +71,7 @@ export const Header = () => {
             onClick={changeLanguage}
             className="text-on-surface-variant hover:text-white transition-colors"
           >
-            <span className="font-bold uppercase text-sm block">{i18n.language}</span>
+            <span className="font-bold uppercase text-sm block">{mounted ? i18n.language : "..."}</span>
           </button>
           <button
             className="text-white"

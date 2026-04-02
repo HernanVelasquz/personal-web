@@ -13,7 +13,7 @@ export const Hero = () => {
     >
       <div className="grid grid-cols-12 w-full items-center">
         <div className="col-span-12 lg:col-span-7 space-y-12 z-20">
-          <h1 className="font-headline font-extrabold text-[3.5rem] leading-[1.1] tracking-tighter text-primary">
+          <h1 className="font-headline font-extrabold text-5xl md:text-[3.5rem] leading-[1.1] tracking-tighter text-primary">
             {t("hero.title1")} <br />{" "}
             <span className="text-outline">{t("hero.title2")}</span>
           </h1>
@@ -39,7 +39,7 @@ export const Hero = () => {
           <div className="absolute inset-0 bg-linear-to-t from-black via-transparent to-transparent z-10"></div>
           <Image
             alt="Hernán David Velásquez Meriño"
-            className="w-full h-auto max-w-md grayscale contrast-110 opacity-90 rounded-sm object-cover"
+            className="w-full h-auto max-w-xl grayscale contrast-110 opacity-90 rounded-sm object-cover shadow-2xl"
             src="/personal-foto.png"
             width={600}
             height={800}
