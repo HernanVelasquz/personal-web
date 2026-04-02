@@ -1,6 +1,10 @@
-import React from "react";
+"use client";
 
-export function TechGrid() {
+import { useTranslation } from "react-i18next";
+
+export const TechGrid = () => {
+  const { t } = useTranslation();
+
   const techItems = [
     { icon: "terminal", label: "Java / Spring Boot" },
     { icon: "settings_ethernet", label: "C# / .NET" },
@@ -15,11 +19,11 @@ export function TechGrid() {
   ];
 
   return (
-    <section className="py-24 px-8 max-w-[1440px] mx-auto bg-black" id="tech">
+    <section className="py-24 px-8 max-w-360 mx-auto bg-black" id="tech">
       <div className="grid grid-cols-12 gap-12">
         <div className="col-span-12 lg:col-span-3">
           <span className="font-label text-on-surface-variant tracking-[0.2em] uppercase text-xs">
-            03. ARSENAL TÉCNICO
+            {t("tech.tag")}
           </span>
         </div>
         <div className="col-span-12 lg:col-span-9 grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-1">
@@ -40,4 +44,4 @@ export function TechGrid() {
       </div>
     </section>
   );
-}
+};

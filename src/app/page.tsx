@@ -7,7 +7,7 @@ import { Gallery } from "@/features/portfolio/components/Gallery";
 import { FaqAccordion } from "@/features/faq/components/FaqAccordion";
 import { ContactSection } from "@/features/contact/components/ContactSection";
 
-export default function Home() {
+const Home = () => {
   return (
     <>
       <Hero />
@@ -20,4 +20,6 @@ export default function Home() {
       <ContactSection />
     </>
   );
-}
+};
+
+export default Home;

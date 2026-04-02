@@ -1,18 +1,37 @@
-import React from "react";
+"use client";
+
+import { useTranslation } from "react-i18next";
 import { ContactForm } from "./ContactForm";
 
-export function ContactSection() {
+const Linkedin = ({ className }: { className?: string }) => (
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
+    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+    <rect x="2" y="9" width="4" height="12"></rect>
+    <circle cx="4" cy="4" r="2"></circle>
+  </svg>
+);
+
+const Github = ({ className }: { className?: string }) => (
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
+    <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+    <path d="M9 18c-4.51 2-5-2-7-2"></path>
+  </svg>
+);
+
+export const ContactSection = () => {
+  const { t } = useTranslation();
+
   return (
-    <section className="py-24 px-8 max-w-[1440px] mx-auto bg-black" id="contact">
+    <section className="py-24 px-8 max-w-360 mx-auto bg-black" id="contact">
       <div className="grid grid-cols-12 gap-12">
         <div className="col-span-12 lg:col-span-5 space-y-12">
           <h2 className="font-headline text-4xl font-extrabold text-primary">
-            Inicia una conversación.
+            {t("contact.title")}
           </h2>
           <div className="space-y-6">
             <div className="space-y-2">
               <p className="font-label text-on-surface-variant uppercase text-xs tracking-widest">
-                Correo Electrónico
+                {t("contact.emailLabel")}
               </p>
               <a
                 className="text-xl font-bold hover:text-primary transition-colors text-white"
@@ -23,7 +42,7 @@ export function ContactSection() {
             </div>
             <div className="space-y-2">
               <p className="font-label text-on-surface-variant uppercase text-xs tracking-widest">
-                Teléfono
+                {t("contact.phoneLabel")}
               </p>
               <a
                 className="text-xl font-bold hover:text-primary transition-colors text-white"
@@ -34,30 +53,24 @@ export function ContactSection() {
             </div>
             <div className="space-y-4 pt-4">
               <p className="font-label text-on-surface-variant uppercase text-xs tracking-widest">
-                Conectar
+                {t("contact.connectLabel")}
               </p>
               <div className="flex gap-4">
                 <a
-                  className="w-12 h-12 flex items-center justify-center border border-outline-variant/30 hover:border-primary transition-all"
-                  href="#"
+                  className="w-12 h-12 flex items-center justify-center border border-outline-variant/30 hover:border-primary text-white hover:text-black transition-all"
+                  href="https://linkedin.com/in/hernanvelasquez"
+                  target="_blank"
+                  rel="noopener noreferrer"
                 >
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    alt="LinkedIn"
-                    className="w-5 h-5 invert"
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLvyP08foTJK4nJgLWQaHBw1mnH3Be3tCsD1S4r2tk9b3Fa6x1IDOyhQz3kPFECgMOfH0hIuHy2MjHqiiIkWXQiBg-PtOgzh2OL33GY3ophQxCE3OTOv3D5SJgg7ckqapgkGV7VfWYhC5bcX3FRp0TUx57dXdu60qQHUpGa7Gt4fGawTojg_4xCLLzsHREDwdY0NRsjlaiEXkhPdIApn048J21na0jdtJtHDEhqN4XXY3SXAkAcnWVNSPSzb_U8LQ-oA0Z0aUmWIoc"
-                  />
+                  <Linkedin className="w-5 h-5" />
                 </a>
                 <a
-                  className="w-12 h-12 flex items-center justify-center border border-outline-variant/30 hover:border-primary transition-all"
-                  href="#"
+                  className="w-12 h-12 flex items-center justify-center border border-outline-variant/30 hover:border-primary text-white hover:text-black transition-all"
+                  href="https://github.com/hernanvelasquez"
+                  target="_blank"
+                  rel="noopener noreferrer"
                 >
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    alt="GitHub"
-                    className="w-5 h-5 invert"
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtyHvPFNHt-DcV9c4mXvAcvqZ1ww8uQnEcwpGbRyh-VbxBOztLzpzTP16s226h1pzKwIidNgerDxJFFohFMhxgHJCt2Zx95vspKb9APQbF7hkssmuBmh97J3cDAKfXNYMvf3WR5DYsbJbj5YqxWQ1g9oODmCMmbL8sSJGwvF8c4FdMM7STJDbkA_mUMmBN4uC0dOAXUj5S5drvgXNZqy8JVa3NXeRKsHtojsJ4-oM6XktJiRRWZisfPuAmbrRsOtkvcHc_GvCHf5Ls"
-                  />
+                  <Github className="w-5 h-5" />
                 </a>
               </div>
             </div>
@@ -70,4 +83,4 @@ export function ContactSection() {
       </div>
     </section>
   );
-}
+};

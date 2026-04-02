@@ -1,24 +1,31 @@
 "use client";
 
 import { useState } from "react";
-import { Menu, X } from "lucide-react";
+import { Menu, X, Globe } from "lucide-react";
+import { useTranslation } from "react-i18next";
 
-export function Header() {
+export const Header = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const { t, i18n } = useTranslation();
 
   const navLinks = [
-    { name: "Inicio", href: "#home", active: true },
-    { name: "Identidad", href: "#who" },
-    { name: "Educación", href: "#studies" },
-    { name: "Arsenal", href: "#tech" },
-    { name: "Experiencia", href: "#experience" },
-    { name: "Portafolio", href: "#portfolio" },
-    { name: "FAQ", href: "#faq" },
+    { name: t("header.home"), href: "#home", active: true },
+    { name: t("header.identity"), href: "#who" },
+    { name: t("header.education"), href: "#studies" },
+    { name: t("header.arsenal"), href: "#tech" },
+    { name: t("header.experience"), href: "#experience" },
+    { name: t("header.portfolio"), href: "#portfolio" },
+    { name: t("header.faq"), href: "#faq" },
   ];
+
+  const changeLanguage = () => {
+    const newLang = i18n.language === "es" ? "en" : "es";
+    i18n.changeLanguage(newLang);
+  };
 
   return (
     <nav className="fixed top-0 w-full z-50 bg-black/70 backdrop-blur-md">
-      <div className="flex justify-between items-center max-w-[1440px] mx-auto px-8 py-6">
+      <div className="flex justify-between items-center max-w-360 mx-auto px-8 py-6">
         <div className="text-xl font-black text-[#ffffff] tracking-tighter font-headline">
           Hernán David Velásquez Meriño
         </div>
@@ -29,7 +36,7 @@ export function Header() {
               key={link.name}
               className={link.active
                 ? "text-[#ffffff] border-b border-[#ffffff] pb-1"
-                : "text-[#c6c6c6] hover:text-[#ffffff] transition-colors duration-300"}
+                : "text-on-surface-variant hover:text-[#ffffff] transition-colors duration-300"}
               href={link.href}
             >
               {link.name}
@@ -37,22 +44,37 @@ export function Header() {
           ))}
         </div>
 
-        <div className="hidden md:block">
+        <div className="hidden md:flex items-center space-x-4">
+          <button
+            onClick={changeLanguage}
+            className="flex items-center gap-2 text-on-surface-variant hover:text-white transition-colors"
+          >
+            <Globe className="w-5 h-5" />
+            <span className="font-bold uppercase text-sm">{i18n.language}</span>
+          </button>
           <a
             className="bg-primary text-on-primary px-6 py-2.5 rounded-sm font-bold scale-95 hover:scale-100 duration-200 ease-in-out"
             href="#contact"
           >
-            Contacto
+            {t("header.contact")}
           </a>
         </div>
 
         {/* Mobile Nav Toggle */}
-        <button
-          className="md:hidden text-white"
-          onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-        >
-          {mobileMenuOpen ? <X /> : <Menu />}
-        </button>
+        <div className="md:hidden flex items-center space-x-4">
+          <button
+            onClick={changeLanguage}
+            className="text-on-surface-variant hover:text-white transition-colors"
+          >
+            <span className="font-bold uppercase text-sm block">{i18n.language}</span>
+          </button>
+          <button
+            className="text-white"
+            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+          >
+            {mobileMenuOpen ? <X /> : <Menu />}
+          </button>
+        </div>
       </div>
 
       {/* Mobile Nav Menu */}
@@ -73,10 +95,10 @@ export function Header() {
             href="#contact"
             onClick={() => setMobileMenuOpen(false)}
           >
-            Contacto
+            {t("header.contact")}
           </a>
         </div>
       )}
     </nav>
   );
-}
+};

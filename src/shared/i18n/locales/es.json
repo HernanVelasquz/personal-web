@@ -1,0 +1,118 @@
+{
+  "header": {
+    "home": "Inicio",
+    "identity": "Identidad",
+    "education": "Educación",
+    "arsenal": "Arsenal",
+    "experience": "Experiencia",
+    "portfolio": "Portafolio",
+    "faq": "FAQ",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "title1": "Desarrollador Full Stack",
+    "title2": "& Ingeniero de Sistemas.",
+    "description": "Especializado en el desarrollo de aplicaciones web y móviles robustas, optimización de rendimiento, seguridad y pipelines de CI/CD. Transformando desafíos complejos en soluciones digitales de alta eficiencia.",
+    "workWithMe": "Trabaja conmigo",
+    "viewProjects": "Ver Proyectos"
+  },
+  "biography": {
+    "tag": "01. Identidad",
+    "title": "Ingeniería de software escalable desde Colombia.",
+    "p1": "Soy un Desarrollador Full Stack ubicado en Colombia, trabajando de forma remota para proyectos globales. Mi enfoque principal es la arquitectura de ecosistemas web y móviles seguros, optimizados y escalables.",
+    "p2": "Con experiencia que abarca todo el ciclo de vida del desarrollo —desde la lógica del backend en Java y .NET hasta frameworks modernos de frontend— me especializo en crear experiencias de usuario fluidas respaldadas por rigurosos estándares de seguridad y flujos de CI/CD automatizados.",
+    "languagesLabel": "Idiomas",
+    "languagesText": "Español (Nativo) / Inglés (B1)",
+    "statusLabel": "Estado",
+    "statusText": "Disponible para Remoto"
+  },
+  "education": {
+    "tag": "02. FORMACIÓN",
+    "degree": "Ingeniería de Sistemas",
+    "university": "CORPORACIÓN UNIVERSITARIA DEL CARIBE CECAR",
+    "expected": "Esperado Mayo 2025"
+  },
+  "tech": {
+    "tag": "03. ARSENAL TÉCNICO"
+  },
+  "experience": {
+    "tag": "04. TRAYECTORIA",
+    "jobs": [
+      {
+        "period": "AGO 2025 — ACTUALIDAD",
+        "role": "Desarrollador Full Stack @ Carvajal Tecnologías y Servicios",
+        "description": "Construyendo aplicaciones empresariales con un enfoque en eficiencia de extremo a extremo y arquitecturas de backend robustas."
+      },
+      {
+        "period": "OCT 2024 — SEPT 2025",
+        "role": "Desarrollador Frontend @ KronosDS S.A.S.",
+        "description": "Liderazgo de iniciativas frontend enfocadas en la optimización del rendimiento e implementación de UI/UX moderna utilizando ecosistemas React y Vue."
+      },
+      {
+        "period": "AGO 2022 — ABRIL 2024",
+        "role": "Desarrollador Full Stack @ Sofka Technologies",
+        "description": "Contribución a migraciones bancarias y financieras de alto impacto, garantizando el cumplimiento de seguridad y la estabilidad del sistema."
+      }
+    ]
+  },
+  "portfolio": {
+    "bgTitle": "PORTAFOLIO",
+    "title": "Casos de Estudio Destacados",
+    "projects": [
+      {
+        "title": "Dale 2.0 - Grupo Aval",
+        "description": "Rediseño y migración integral de la aplicación para una de las billeteras digitales líderes de Colombia, mejorando la escalabilidad y el flujo de usuario.",
+        "tags": ["FINTECH", "MÓVIL"]
+      },
+      {
+        "title": "Diners Club - Ecuador",
+        "description": "Migración de aplicación bancaria de extremo a extremo enfocada en protocolos de seguridad de alto nivel y modernización de sistemas legados.",
+        "tags": ["BANCA", "SEGURIDAD"]
+      },
+      {
+        "title": "Cotizadores - SURA México",
+        "description": "Plataforma de unificación de servicios diseñada para agilizar los procesos de cotización de seguros a través de una arquitectura de API unificada.",
+        "tags": ["SERVICIOS", "API MESH"]
+      }
+    ]
+  },
+  "faq": {
+    "title": "Datos rápidos.",
+    "subtitle": "Información esencial sobre mi perfil profesional y disponibilidad.",
+    "items": [
+      {
+        "question": "Ubicación de Trabajo y Disponibilidad",
+        "answer": "Residente en Colombia, estoy totalmente equipado y con experiencia en entornos remotos a través de múltiples zonas horarias (EST/CET/BRT)."
+      },
+      {
+        "question": "Especialización Técnica Principal",
+        "answer": "Cierro la brecha entre backends de alto rendimiento en Java/Spring Boot y frontends fluidos en React/Next.js, gestionados mediante Docker/K8s en AWS."
+      },
+      {
+        "question": "Situación Académica",
+        "answer": "Estoy cursando mi último año de Ingeniería de Sistemas, aportando tanto rigor académico como una significativa experiencia en la industria."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Inicia una conversación.",
+    "emailLabel": "Correo Electrónico",
+    "phoneLabel": "Teléfono",
+    "connectLabel": "Conectar",
+    "form": {
+      "successTitle": "¡Mensaje Enviado!",
+      "successMessage": "Gracias por contactarme. Te responderé a la brevedad posible.",
+      "nameLabel": "Tu Nombre",
+      "namePlaceholder": "John Doe",
+      "emailLabel": "Correo Electrónico",
+      "emailPlaceholder": "john@example.com",
+      "messageLabel": "Mensaje",
+      "messagePlaceholder": "¿Cómo puedo ayudarte en tu próximo proyecto?",
+      "sending": "Enviando...",
+      "submit": "Enviar Consulta"
+    }
+  },
+  "footer": {
+    "copyright": "© {{year}} Hernán David Velásquez Meriño. Profesional en Ingeniería de Sistemas."
+  }
+}

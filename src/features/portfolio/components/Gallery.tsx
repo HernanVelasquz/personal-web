@@ -1,33 +1,25 @@
-export function Gallery() {
-  const projects = [
-    {
-      title: "Dale 2.0 - Grupo Aval",
-      description:
-        "Rediseño y migración integral de la aplicación para una de las billeteras digitales líderes de Colombia, mejorando la escalabilidad y el flujo de usuario.",
-      tags: ["FINTECH", "MÓVIL"],
-    },
-    {
-      title: "Diners Club - Ecuador",
-      description:
-        "Migración de aplicación bancaria de extremo a extremo enfocada en protocolos de seguridad de alto nivel y modernización de sistemas legados.",
-      tags: ["BANCA", "SEGURIDAD"],
-    },
-    {
-      title: "Cotizadores - SURA México",
-      description:
-        "Plataforma de unificación de servicios diseñada para agilizar los procesos de cotización de seguros a través de una arquitectura de API unificada.",
-      tags: ["SERVICIOS", "API MESH"],
-    },
-  ];
+"use client";
+
+import { useTranslation } from "react-i18next";
+
+export const Gallery = () => {
+  const { t } = useTranslation();
+
+  const projects = t("portfolio.projects", { returnObjects: true }) as Array<{
+    title: string;
+    description: string;
+    tags: string[];
+  }>;
 
   return (
-    <section className="py-24 px-8 max-w-[1440px] mx-auto" id="portfolio">
+    <section className="py-24 px-8 max-w-360 mx-auto" id="portfolio">
       <div className="mb-16">
         <h2 className="font-headline text-[4rem] font-black tracking-tighter text-primary/10 select-none uppercase">
-          PORTAFOLIO
+          {t("portfolio.bgTitle")}
         </h2>
-        <p className="font-headline text-3xl font-bold -mt-10 relative z-10 pl-2 border-l-4 border-primary text-white">
-          Casos de Estudio Destacados
+        {/* Adjusted spacing from -mt-10 to -mt-5 as requested */}
+        <p className="font-headline text-3xl font-bold -mt-5 relative z-10 pl-2 border-l-4 border-primary text-white">
+          {t("portfolio.title")}
         </p>
       </div>
       <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -36,7 +28,7 @@ export function Gallery() {
             key={index}
             className="group bg-surface hover:bg-surface-container transition-all duration-500 rounded-sm overflow-hidden flex flex-col"
           >
-            <div className="p-8 space-y-4 flex-grow">
+            <div className="p-8 space-y-4 grow">
               <div className="flex flex-wrap gap-2">
                 {project.tags.map((tag, tagIndex) => (
                   <span
@@ -59,4 +51,4 @@ export function Gallery() {
       </div>
     </section>
   );
-}
+};

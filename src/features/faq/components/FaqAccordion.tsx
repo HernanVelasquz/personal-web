@@ -1,38 +1,30 @@
-import React from "react";
+"use client";
 
-export function FaqAccordion() {
-  const faqs = [
-    {
-      question: "Ubicación de Trabajo y Disponibilidad",
-      answer: "Residente en Colombia, estoy totalmente equipado y con experiencia en entornos remotos a través de múltiples zonas horarias (EST/CET/BRT).",
-    },
-    {
-      question: "Especialización Técnica Principal",
-      answer: "Cierro la brecha entre backends de alto rendimiento en Java/Spring Boot y frontends fluidos en React/Next.js, gestionados mediante Docker/K8s en AWS.",
-    },
-    {
-      question: "Situación Académica",
-      answer: "Estoy cursando mi último año de Ingeniería de Sistemas, aportando tanto rigor académico como una significativa experiencia en la industria.",
-    },
-  ];
+import { useTranslation } from "react-i18next";
+
+export const FaqAccordion = () => {
+  const { t } = useTranslation();
+
+  const faqs = t("faq.items", { returnObjects: true }) as Array<{
+    question: string;
+    answer: string;
+  }>;
 
   return (
     <section
-      className="py-24 px-8 max-w-[1440px] mx-auto bg-surface-container-lowest relative overflow-hidden"
+      className="py-24 px-8 max-w-360 mx-auto bg-surface-container-lowest relative overflow-hidden"
       id="faq"
     >
       <div className="absolute right-0 top-0 opacity-5 pointer-events-none transform translate-x-1/4 -translate-y-1/4">
-        <span className="material-symbols-outlined text-[30rem]">
-          terminal
-        </span>
+        <span className="material-symbols-outlined text-[30rem]">terminal</span>
       </div>
       <div className="grid grid-cols-12 gap-12 relative z-10">
         <div className="col-span-12 lg:col-span-4">
           <h2 className="font-headline text-3xl font-bold mb-6 text-white">
-            Datos rápidos.
+            {t("faq.title")}
           </h2>
           <p className="text-on-surface-variant leading-relaxed">
-            Información esencial sobre mi perfil profesional y disponibilidad.
+            {t("faq.subtitle")}
           </p>
         </div>
         <div className="col-span-12 lg:col-span-8 space-y-4">
@@ -56,4 +48,4 @@ export function FaqAccordion() {
       </div>
     </section>
   );
-}
+};

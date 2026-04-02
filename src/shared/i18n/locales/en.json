@@ -1,0 +1,118 @@
+{
+  "header": {
+    "home": "Home",
+    "identity": "Identity",
+    "education": "Education",
+    "arsenal": "Arsenal",
+    "experience": "Experience",
+    "portfolio": "Portfolio",
+    "faq": "FAQ",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title1": "Full Stack Developer",
+    "title2": "& Systems Engineer.",
+    "description": "Specialized in building robust web and mobile applications, optimizing performance, ensuring security, and automating CI/CD pipelines. Transforming complex challenges into highly efficient digital solutions.",
+    "workWithMe": "Work with me",
+    "viewProjects": "View Projects"
+  },
+  "biography": {
+    "tag": "01. Identity",
+    "title": "Scalable Software Engineering from Colombia.",
+    "p1": "I am a Full Stack Developer located in Colombia, working remotely for global projects. My primary focus is architecting secure, optimized, and scalable web and mobile ecosystems.",
+    "p2": "With experience covering the entire development lifecycle—from backend logic in Java and .NET to modern frontend frameworks—I specialize in creating fluid user experiences backed by rigorous security standards and automated CI/CD workflows.",
+    "languagesLabel": "Languages",
+    "languagesText": "Spanish (Native) / English (B1)",
+    "statusLabel": "Status",
+    "statusText": "Available for Remote"
+  },
+  "education": {
+    "tag": "02. EDUCATION",
+    "degree": "Systems Engineering",
+    "university": "CORPORACIÓN UNIVERSITARIA DEL CARIBE CECAR",
+    "expected": "Expected May 2025"
+  },
+  "tech": {
+    "tag": "03. TECHNICAL ARSENAL"
+  },
+  "experience": {
+    "tag": "04. TRAJECTORY",
+    "jobs": [
+      {
+        "period": "AUG 2025 — PRESENT",
+        "role": "Full Stack Developer @ Carvajal Tecnologías y Servicios",
+        "description": "Building enterprise applications with a focus on end-to-end efficiency and robust backend architectures."
+      },
+      {
+        "period": "OCT 2024 — SEPT 2025",
+        "role": "Frontend Developer @ KronosDS S.A.S.",
+        "description": "Leading frontend initiatives focused on performance optimization and modern UI/UX implementation using React and Vue ecosystems."
+      },
+      {
+        "period": "AUG 2022 — APRIL 2024",
+        "role": "Full Stack Developer @ Sofka Technologies",
+        "description": "Contributing to high-impact banking and financial migrations, ensuring security compliance and system stability."
+      }
+    ]
+  },
+  "portfolio": {
+    "bgTitle": "PORTFOLIO",
+    "title": "Featured Case Studies",
+    "projects": [
+      {
+        "title": "Dale 2.0 - Grupo Aval",
+        "description": "Comprehensive redesign and application migration for one of Colombia's leading digital wallets, improving scalability and user flow.",
+        "tags": ["FINTECH", "MOBILE"]
+      },
+      {
+        "title": "Diners Club - Ecuador",
+        "description": "End-to-end banking application migration focused on high-level security protocols and legacy system modernization.",
+        "tags": ["BANKING", "SECURITY"]
+      },
+      {
+        "title": "Pricing Engines - SURA Mexico",
+        "description": "Service unification platform designed to streamline insurance quoting processes via a unified API architecture.",
+        "tags": ["SERVICES", "API MESH"]
+      }
+    ]
+  },
+  "faq": {
+    "title": "Quick Facts.",
+    "subtitle": "Essential information regarding my professional profile and availability.",
+    "items": [
+      {
+        "question": "Work Location and Availability",
+        "answer": "Residing in Colombia, I am fully equipped and experienced in remote environments across multiple time zones (EST/CET/BRT)."
+      },
+      {
+        "question": "Core Technical Expertise",
+        "answer": "I bridge the gap between high-performance backends in Java/Spring Boot and fluid frontends in React/Next.js, managed through Docker/K8s on AWS."
+      },
+      {
+        "question": "Academic Standing",
+        "answer": "I am in my final year of Systems Engineering, bringing both academic rigor and significant industry experience."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Start a conversation.",
+    "emailLabel": "Email Address",
+    "phoneLabel": "Phone Number",
+    "connectLabel": "Connect",
+    "form": {
+      "successTitle": "Message Sent!",
+      "successMessage": "Thank you for reaching out. I will respond to you as soon as possible.",
+      "nameLabel": "Your Name",
+      "namePlaceholder": "John Doe",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "john@example.com",
+      "messageLabel": "Message",
+      "messagePlaceholder": "How can I help you with your next project?",
+      "sending": "Sending...",
+      "submit": "Send Inquiry"
+    }
+  },
+  "footer": {
+    "copyright": "© {{year}} Hernán David Velásquez Meriño. Systems Engineering Professional."
+  }
+}
