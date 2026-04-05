@@ -1,10 +1,9 @@
 "use client";
 
-import { useTranslation } from "react-i18next";
+import { useFooterViewModel } from "../viewModels/useFooterViewModel";
 
 export const Footer = () => {
-  const { t } = useTranslation();
-  const currentYear = new Date().getFullYear();
+  const { data, loading } = useFooterViewModel();
 
   return (
     <footer className="w-full py-16 bg-black border-t border-white/5">
@@ -28,7 +27,7 @@ export const Footer = () => {
           </a>
         </div>
         <p className="font-body text-[0.75rem] uppercase tracking-widest text-on-surface-variant text-center">
-          {t("footer.copyright", { year: currentYear.toString() })}
+          {data.copyright}
         </p>
       </div>
     </footer>

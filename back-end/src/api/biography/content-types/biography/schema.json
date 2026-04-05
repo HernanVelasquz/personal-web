@@ -1,0 +1,41 @@
+{
+  "kind": "singleType",
+  "collectionName": "biographies",
+  "info": {
+    "singularName": "biography",
+    "pluralName": "biographies",
+    "displayName": "Biography"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "tag": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "p1": {
+      "type": "text",
+      "required": true
+    },
+    "p2": {
+      "type": "text",
+      "required": true
+    },
+    "languagesLabel": {
+      "type": "string"
+    },
+    "languagesText": {
+      "type": "string"
+    },
+    "statusLabel": {
+      "type": "string"
+    },
+    "statusText": {
+      "type": "string"
+    }
+  }
+}

@@ -1,25 +1,19 @@
 "use client";
 
-import { useTranslation } from "react-i18next";
+import { usePortfolioViewModel } from "../viewModels/usePortfolioViewModel";
 
 export const Gallery = () => {
-  const { t } = useTranslation();
-
-  const projects = t("portfolio.projects", { returnObjects: true }) as Array<{
-    title: string;
-    description: string;
-    tags: string[];
-  }>;
+  const { projects, bgTitle, title, loading } = usePortfolioViewModel();
 
   return (
     <section className="py-24 px-8 max-w-360 mx-auto" id="portfolio">
       <div className="mb-16">
         <h2 className="font-headline text-[4rem] font-black tracking-tighter text-primary/10 select-none uppercase">
-          {t("portfolio.bgTitle")}
+          {bgTitle}
         </h2>
         {/* Adjusted spacing from -mt-10 to -mt-5 as requested */}
         <p className="font-headline text-3xl font-bold -mt-5 relative z-10 pl-2 border-l-4 border-primary text-white">
-          {t("portfolio.title")}
+          {title}
         </p>
       </div>
       <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -30,7 +24,7 @@ export const Gallery = () => {
           >
             <div className="p-8 space-y-4 grow">
               <div className="flex flex-wrap gap-2">
-                {project.tags.map((tag, tagIndex) => (
+                {project.tags?.map((tag, tagIndex) => (
                   <span
                     key={tagIndex}
                     className="font-label text-[0.6rem] px-2 py-1 bg-surface-container-highest text-white"

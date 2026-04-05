@@ -1,16 +1,9 @@
 "use client";
 
-import { useTranslation } from "react-i18next";
+import { useExperienceViewModel } from "../viewModels/useExperienceViewModel";
 
 export const Timeline = () => {
-  const { t } = useTranslation();
-
-  // Use the returnFromTranslation parameter to get an array of jobs translation items
-  const jobs = t("experience.jobs", { returnObjects: true }) as Array<{
-    period: string;
-    role: string;
-    description: string;
-  }>;
+  const { jobs, tag, loading } = useExperienceViewModel();
 
   return (
     <section
@@ -20,7 +13,7 @@ export const Timeline = () => {
       <div className="grid grid-cols-12 gap-12">
         <div className="col-span-12 lg:col-span-3">
           <span className="font-label text-on-surface-variant tracking-[0.2em] uppercase text-xs">
-            {t("experience.tag")}
+            {tag}
           </span>
         </div>
         <div className="col-span-12 lg:col-span-9 space-y-16">
